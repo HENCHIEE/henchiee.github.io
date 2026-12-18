@@ -1,0 +1,104 @@
+:root {
+  --ink: #2b2118;
+  --muted: #6b5a4c;
+  --accent: #b5442a;
+  --accent-dark: #8f3320;
+  --card: #fffaf4;
+  --line: #ecd9c6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  line-height: 1.6;
+  min-height: 100vh;
+  background-color: #f6d6a8;
+  background-image: linear-gradient(
+    180deg,
+    #3b2a5a 0%,
+    #8a3f6b 12%,
+    #d9534f 28%,
+    #f28c38 45%,
+    #f7b955 62%,
+    #fbe3b0 80%,
+    #fdf1d8 100%
+  );
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+a { color: var(--accent); }
+a:focus-visible, .btn:focus-visible { outline: 3px solid #1d3557; outline-offset: 2px; }
+
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 1.25rem; }
+header { padding-top: 2.5rem; color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,.45); }
+
+h1 { margin: 0; font-size: 2.2rem; }
+.headline { font-size: 1.15rem; margin: .3rem 0 1.1rem; }
+
+main {
+  background: rgba(255, 250, 244, .94);
+  border-radius: 14px;
+  box-shadow: 0 6px 24px rgba(59, 42, 90, .25);
+}
+
+h2 { margin-top: 2rem; border-bottom: 2px solid var(--line); padding-bottom: .3rem; }
+h2:first-child { margin-top: .5rem; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+}
+.card h3 { margin: .2rem 0; }
+
+.badge {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-size: .75rem;
+  padding: .1rem .6rem;
+  border-radius: 99px;
+}
+
+.tags { color: var(--muted); font-size: .9rem; margin: .2rem 0 .6rem; }
+
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  padding: .5rem 1rem;
+  border-radius: 6px;
+  margin: .25rem .5rem .25rem 0;
+  text-shadow: none;
+  border: 2px solid var(--accent);
+}
+.btn:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+.btn.alt { background: #fff; color: var(--accent); }
+.btn.alt:hover { background: #fff1e6; }
+
+ul { padding-left: 1.2rem; }
+
+.about-wrap { display: flex; gap: 1.25rem; align-items: flex-start; }
+.headshot {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--line);
+  flex-shrink: 0;
+}
+
+footer { color: var(--ink); font-size: .9rem; padding-bottom: 2.5rem; text-align: center; }
+
+@media (max-width: 560px) {
+  .about-wrap { flex-direction: column; align-items: center; }
+  h1 { font-size: 1.8rem; }
+}
