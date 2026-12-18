@@ -5,40 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Isaac Herrera | Software Engineer, Tucson AZ</title>
   <meta name="description" content="Portfolio of Isaac Herrera, a Tucson-based software engineer building lightweight, accessible websites and apps.">
-  <style>
-    :root { --ink:#1f2933; --muted:#52606d; --accent:#2f6f4f; --bg:#f7f8f5; --card:#fff; }
-    * { box-sizing:border-box; }
-    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
-    a { color:var(--accent); }
-    a:focus-visible, .btn:focus-visible { outline:3px solid #f0b429; outline-offset:2px; }
-    main, header, footer { max-width:760px; margin:0 auto; padding:1.25rem; }
-    header { padding-top:2.5rem; }
-    h1 { margin:0; font-size:2rem; }
-    .headline { color:var(--muted); font-size:1.1rem; margin:.25rem 0 1rem; }
-    h2 { margin-top:2.25rem; border-bottom:2px solid #dfe5dc; padding-bottom:.3rem; }
-    .card { background:var(--card); border:1px solid #dfe5dc; border-radius:10px; padding:1rem 1.25rem; margin:1rem 0; }
-    .card h3 { margin:.2rem 0; }
-    .badge { display:inline-block; background:var(--accent); color:#fff; font-size:.75rem; padding:.1rem .6rem; border-radius:99px; }
-    .tags { color:var(--muted); font-size:.9rem; margin:.2rem 0 .6rem; }
-    .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:.5rem 1rem; border-radius:6px; margin:.25rem .5rem .25rem 0; }
-    .btn.alt { background:#fff; color:var(--accent); border:2px solid var(--accent); }
-    ul { padding-left:1.2rem; }
-    footer { color:var(--muted); font-size:.9rem; padding-bottom:2.5rem; }
-  </style>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <header>
   <h1>Isaac Herrera</h1>
   <p class="headline">Software engineer in Tucson building lightweight, accessible websites and apps.</p>
   <a class="btn" href="#projects">See my projects</a>
-  <a class="btn alt" href="resume.pdf">Download resume (PDF)</a>
+  <a class="btn alt" href="resume.pdf" target="_blank" rel="noopener">View resume (PDF)</a>
 </header>
 
 <main>
   <section id="about">
     <h2>About</h2>
-    <p>I hold a B.S. in Software Engineering from Western Governors University (May 2026). I build practical websites and apps, with a focus on pages that load quickly on phones and are easy for everyone to use. I'm bilingual in English and Spanish.</p>
-    <p><strong>Currently:</strong> I'm an occupational therapy assistant instructor at Pima Medical Institute and a certified occupational therapy assistant at Catalina Post Acute (since 2021). I'm building software alongside that work.</p>
+    <div class="about-wrap">
+      <img class="headshot" src="headshot.jpeg" alt="Headshot of Isaac Herrera" width="160" height="160">
+      <div>
+        <p>I've lived in Arizona my whole life, and I love Tucson. Outside of work, you'll usually find me running, hiking or walking my dogs. I'm bilingual in English and Spanish.</p>
+        <p>I hold a B.S. in Software Engineering from Western Governors University (May 2026). I build practical websites and apps, with a focus on pages that load quickly on phones and are easy for everyone to use.</p>
+        <p>I love learning and stay busy. I teach as an occupational therapy assistant instructor at Pima Medical Institute, and I still practice as an OTA in Tucson facilities, including Catalina Post Acute. I'm also continuing to grow my skills as a software developer.</p>
+      </div>
+    </div>
   </section>
 
   <section id="projects">
